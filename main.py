@@ -114,3 +114,17 @@ def solve(ns):
             cache[n] = v
         out.append(v)
     return out
+
+
+def _main():
+    import sys
+    data = sys.stdin.read().split()
+    if not data:
+        return
+    n = int(data[0])
+    ns = [int(x) for x in data[1:1 + n]]
+    sys.stdout.write("\n".join(str(v) for v in solve(ns)) + "\n")
+
+
+if __name__ == "__main__":
+    _main()
